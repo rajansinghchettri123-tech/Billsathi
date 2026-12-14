@@ -1,0 +1,9 @@
+{
+  "name": "BillSathi - Smart Billing",
+  "short_name": "BillSathi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#1769aa",
+  "description": "Free offline billing and invoice app for Nepal"
+}
